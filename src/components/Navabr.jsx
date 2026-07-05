@@ -2,7 +2,7 @@ import dayjs from "dayjs"
 
 import { navLinks , navIcons} from "../constants"
 
-const Navabr = () => {
+const Navbar = () => {
   return (
     <nav>
     <div>
@@ -20,7 +20,7 @@ const Navabr = () => {
 
     <div>
     <ul>
-        {navIcons.map(( id, img ) => (
+        {navIcons.map(( {id, img} ) => (
             <li key={id}>
                 <img src={img}  className="hover-icon"   alt={`icon-${id}`} />
             </li>
@@ -33,4 +33,4 @@ const Navabr = () => {
   )
 }
 
-export default Navabr
+export default Navbar
