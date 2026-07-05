@@ -1,9 +1,11 @@
-import Navabr from "./components/Navabr"
+import { Navbar, Welcome, Dock } from "#components"
 
 const App = () => {
   return (
     <main>
-      <Navabr/>
+      <Navbar/>
+      <Welcome/>
+      <Dock/>
     </main>
   )
 }

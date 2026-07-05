@@ -20,7 +20,7 @@ const Navabr = () => {
 
     <div>
     <ul>
-        {navIcons.map(( id, img ) => (
+        {navIcons.map(( {id, img} ) => (
             <li key={id}>
                 <img src={img}  className="hover-icon"   alt={`icon-${id}`} />
             </li>
