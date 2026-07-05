@@ -2,7 +2,7 @@ import dayjs from "dayjs"
 
 import { navLinks , navIcons} from "../constants"
 
-const Navabr = () => {
+const Navbar = () => {
   return (
     <nav>
     <div>
@@ -33,4 +33,4 @@ const Navabr = () => {
   )
 }
 
-export default Navabr
+export default Navbar
